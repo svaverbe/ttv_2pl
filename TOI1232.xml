@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- TOI-1232 transit times from Mihaylov et al. 2026, AJ 171:173 -->
+<!-- Table A3: Midtransit Time Estimates of TOI-1232 b -->
+<!-- Times converted to BJD: tBJD = (tbjd_minus_t0) + 2458000.0 -->
+<!-- t0 = 2458000.0 BJD -->
+<!-- Uncertainties: mean of lower and upper 1-sigma (in days) -->
+<data>
+  <row><ok>True</ok><cycle>1</cycle><transit_midtime>2458330.1897</transit_midtime><transit_midtime_min>0.0034</transit_midtime_min><transit_midtime_plus>0.0034</transit_midtime_plus></row>
+  <row><ok>True</ok><cycle>2</cycle><transit_midtime>2458344.4499</transit_midtime><transit_midtime_min>0.0048</transit_midtime_min><transit_midtime_plus>0.0049</transit_midtime_plus></row>
+  <row><ok>True</ok><cycle>5</cycle><transit_midtime>2458387.2389</transit_midtime><transit_midtime_min>0.0051</transit_midtime_min><transit_midtime_plus>0.0051</transit_midtime_plus></row>
+  <row><ok>True</ok><cycle>6</cycle><transit_midtime>2458401.5016</transit_midtime><transit_midtime_min>0.0033</transit_midtime_min><transit_midtime_plus>0.0032</transit_midtime_plus></row>
+  <row><ok>True</ok><cycle>7</cycle><transit_midtime>2458415.7570</transit_midtime><transit_midtime_min>0.0036</transit_midtime_min><transit_midtime_plus>0.0037</transit_midtime_plus></row>
+  <row><ok>True</ok><cycle>8</cycle><transit_midtime>2458430.0029</transit_midtime><transit_midtime_min>0.0035</transit_midtime_min><transit_midtime_plus>0.0035</transit_midtime_plus></row>
+  <row><ok>True</ok><cycle>9</cycle><transit_midtime>2458444.2563</transit_midtime><transit_midtime_min>0.0045</transit_midtime_min><transit_midtime_plus>0.0039</transit_midtime_plus></row>
+  <row><ok>True</ok><cycle>10</cycle><transit_midtime>2458458.5109</transit_midtime><transit_midtime_min>0.0037</transit_midtime_min><transit_midtime_plus>0.0037</transit_midtime_plus></row>
+  <row><ok>True</ok><cycle>11</cycle><transit_midtime>2458472.7612</transit_midtime><transit_midtime_min>0.0055</transit_midtime_min><transit_midtime_plus>0.0055</transit_midtime_plus></row>
+  <row><ok>True</ok><cycle>12</cycle><transit_midtime>2458487.0041</transit_midtime><transit_midtime_min>0.0060</transit_midtime_min><transit_midtime_plus>0.0055</transit_midtime_plus></row>
+  <row><ok>True</ok><cycle>13</cycle><transit_midtime>2458501.2493</transit_midtime><transit_midtime_min>0.0050</transit_midtime_min><transit_midtime_plus>0.0050</transit_midtime_plus></row>
+  <row><ok>True</ok><cycle>14</cycle><transit_midtime>2458515.5045</transit_midtime><transit_midtime_min>0.0046</transit_midtime_min><transit_midtime_plus>0.0044</transit_midtime_plus></row>
+  <row><ok>True</ok><cycle>17</cycle><transit_midtime>2458558.2707</transit_midtime><transit_midtime_min>0.0020</transit_midtime_min><transit_midtime_plus>0.0020</transit_midtime_plus></row>
+  <row><ok>True</ok><cycle>18</cycle><transit_midtime>2458572.5198</transit_midtime><transit_midtime_min>0.0020</transit_midtime_min><transit_midtime_plus>0.0020</transit_midtime_plus></row>
+  <row><ok>True</ok><cycle>19</cycle><transit_midtime>2458586.7907</transit_midtime><transit_midtime_min>0.0019</transit_midtime_min><transit_midtime_plus>0.0019</transit_midtime_plus></row>
+  <row><ok>True</ok><cycle>20</cycle><transit_midtime>2458601.0491</transit_midtime><transit_midtime_min>0.0019</transit_midtime_min><transit_midtime_plus>0.0019</transit_midtime_plus></row>
+  <row><ok>True</ok><cycle>21</cycle><transit_midtime>2458615.3137</transit_midtime><transit_midtime_min>0.0018</transit_midtime_min><transit_midtime_plus>0.0018</transit_midtime_plus></row>
+  <row><ok>True</ok><cycle>24</cycle><transit_midtime>2458658.0792</transit_midtime><transit_midtime_min>0.0038</transit_midtime_min><transit_midtime_plus>0.0038</transit_midtime_plus></row>
+  <row><ok>True</ok><cycle>25</cycle><transit_midtime>2458672.3346</transit_midtime><transit_midtime_min>0.0031</transit_midtime_min><transit_midtime_plus>0.0030</transit_midtime_plus></row>
+  <row><ok>True</ok><cycle>43</cycle><transit_midtime>2458928.9109</transit_midtime><transit_midtime_min>0.0026</transit_midtime_min><transit_midtime_plus>0.0028</transit_midtime_plus></row>
+  <row><ok>True</ok><cycle>47</cycle><transit_midtime>2458985.9024</transit_midtime><transit_midtime_min>0.0045</transit_midtime_min><transit_midtime_plus>0.0042</transit_midtime_plus></row>
+  <row><ok>True</ok><cycle>49</cycle><transit_midtime>2459014.4174</transit_midtime><transit_midtime_min>0.0047</transit_midtime_min><transit_midtime_plus>0.0050</transit_midtime_plus></row>
+  <row><ok>True</ok><cycle>51</cycle><transit_midtime>2459042.9254</transit_midtime><transit_midtime_min>0.0018</transit_midtime_min><transit_midtime_plus>0.0017</transit_midtime_plus></row>
+  <row><ok>True</ok><cycle>52</cycle><transit_midtime>2459057.1874</transit_midtime><transit_midtime_min>0.0024</transit_midtime_min><transit_midtime_plus>0.0024</transit_midtime_plus></row>
+  <row><ok>True</ok><cycle>53</cycle><transit_midtime>2459071.4564</transit_midtime><transit_midtime_min>0.0028</transit_midtime_min><transit_midtime_plus>0.0028</transit_midtime_plus></row>
+  <row><ok>True</ok><cycle>65</cycle><transit_midtime>2459242.4828</transit_midtime><transit_midtime_min>0.0018</transit_midtime_min><transit_midtime_plus>0.0019</transit_midtime_plus></row>
+  <row><ok>True</ok><cycle>66</cycle><transit_midtime>2459256.7343</transit_midtime><transit_midtime_min>0.0020</transit_midtime_min><transit_midtime_plus>0.0018</transit_midtime_plus></row>
+  <row><ok>True</ok><cycle>68</cycle><transit_midtime>2459285.2542</transit_midtime><transit_midtime_min>0.0015</transit_midtime_min><transit_midtime_plus>0.0015</transit_midtime_plus></row>
+  <row><ok>True</ok><cycle>69</cycle><transit_midtime>2459299.5151</transit_midtime><transit_midtime_min>0.0019</transit_midtime_min><transit_midtime_plus>0.0019</transit_midtime_plus></row>
+  <row><ok>True</ok><cycle>70</cycle><transit_midtime>2459313.7772</transit_midtime><transit_midtime_min>0.0015</transit_midtime_min><transit_midtime_plus>0.0014</transit_midtime_plus></row>
+  <row><ok>True</ok><cycle>71</cycle><transit_midtime>2459328.0406</transit_midtime><transit_midtime_min>0.0016</transit_midtime_min><transit_midtime_plus>0.0016</transit_midtime_plus></row>
+  <row><ok>True</ok><cycle>72</cycle><transit_midtime>2459342.3026</transit_midtime><transit_midtime_min>0.0014</transit_midtime_min><transit_midtime_plus>0.0014</transit_midtime_plus></row>
+  <row><ok>True</ok><cycle>73</cycle><transit_midtime>2459356.5535</transit_midtime><transit_midtime_min>0.0014</transit_midtime_min><transit_midtime_plus>0.0015</transit_midtime_plus></row>
+  <row><ok>True</ok><cycle>117</cycle><transit_midtime>2459983.7231</transit_midtime><transit_midtime_min>0.0012</transit_midtime_min><transit_midtime_plus>0.0013</transit_midtime_plus></row>
+  <row><ok>True</ok><cycle>118</cycle><transit_midtime>2459997.9843</transit_midtime><transit_midtime_min>0.0015</transit_midtime_min><transit_midtime_plus>0.0015</transit_midtime_plus></row>
+  <row><ok>True</ok><cycle>119</cycle><transit_midtime>2460012.2452</transit_midtime><transit_midtime_min>0.0016</transit_midtime_min><transit_midtime_plus>0.0015</transit_midtime_plus></row>
+  <row><ok>True</ok><cycle>120</cycle><transit_midtime>2460026.5076</transit_midtime><transit_midtime_min>0.0015</transit_midtime_min><transit_midtime_plus>0.0015</transit_midtime_plus></row>
+  <row><ok>True</ok><cycle>122</cycle><transit_midtime>2460055.0242</transit_midtime><transit_midtime_min>0.0019</transit_midtime_min><transit_midtime_plus>0.0019</transit_midtime_plus></row>
+  <row><ok>True</ok><cycle>127</cycle><transit_midtime>2460126.2854</transit_midtime><transit_midtime_min>0.0021</transit_midtime_min><transit_midtime_plus>0.0020</transit_midtime_plus></row>
+  <row><ok>True</ok><cycle>128</cycle><transit_midtime>2460140.5308</transit_midtime><transit_midtime_min>0.0021</transit_midtime_min><transit_midtime_plus>0.0020</transit_midtime_plus></row>
+  <row><ok>True</ok><cycle>130</cycle><transit_midtime>2460169.0313</transit_midtime><transit_midtime_min>0.0014</transit_midtime_min><transit_midtime_plus>0.0014</transit_midtime_plus></row>
+  <row><ok>True</ok><cycle>131</cycle><transit_midtime>2460183.2800</transit_midtime><transit_midtime_min>0.0016</transit_midtime_min><transit_midtime_plus>0.0016</transit_midtime_plus></row>
+  <row><ok>True</ok><cycle>132</cycle><transit_midtime>2460197.5447</transit_midtime><transit_midtime_min>0.0023</transit_midtime_min><transit_midtime_plus>0.0023</transit_midtime_plus></row>
+  <row><ok>True</ok><cycle>146</cycle><transit_midtime>2460397.1076</transit_midtime><transit_midtime_min>0.0018</transit_midtime_min><transit_midtime_plus>0.0018</transit_midtime_plus></row>
+  <row><ok>True</ok><cycle>154</cycle><transit_midtime>2460511.1672</transit_midtime><transit_midtime_min>0.0016</transit_midtime_min><transit_midtime_plus>0.0017</transit_midtime_plus></row>
+</data>
